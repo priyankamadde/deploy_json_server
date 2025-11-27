@@ -1,0 +1,14 @@
+{
+  "name": "deploy_json_server",
+  "version": "1.0.0",
+  "description": "JSON Server deployment setup",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "server": "json-server --watch db.json --port 8000"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "json-server": "^0.17.3"
+  }
+}
